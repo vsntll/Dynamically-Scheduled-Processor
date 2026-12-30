@@ -1,5 +1,7 @@
 # **Dynamically Scheduled Processor — Heuristic Design Space Exploration with SimpleScalar**
 
+Project page: [vsntll.github.io/p/scheduled-processor](https://vsntll.github.io/p/scheduled-processor/)
+
 ## **Overview**
 I built a framework to explore a high‑dimensional CPU microarchitecture design space using SimpleScalar as the evaluation engine. The system samples and evaluates processor pipeline and memory hierarchy configurations across 18 encoded parameters, using a fixed 5‑benchmark suite. The goal is to identify designs that balance performance, energy, and area using four composite objectives: **ED2P**, **EDP**, **ED2AP**, and **EDAP**. The framework includes:
 - **Configuration validator** that enforces cross‑parameter constraints (cache inclusivity, block‑size relationships, associativity/latency linkages, queue sizes, etc.).
